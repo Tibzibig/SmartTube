@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "opengame-motion-lab": {
+      "version": "1.0.0",
+      "installedAt": "2026-12-13T15:28:37.861Z",
+      "platform": "claude-code"
+    }
+  }
+}
